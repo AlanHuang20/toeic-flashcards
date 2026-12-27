@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "word": "revenue",
+    "pos": "n.",
+    "meaning": "營收、收益",
+    "example": "Annual revenue rose by 12 percent last year.",
+    "exampleZh": "去年全年營收成長了 12%。",
+    "tip": "revenue 是扣除成本前的收入，profit 是扣除成本與費用後的利潤。"
+  },
+  {
+    "id": 2,
+    "word": "profit",
+    "pos": "n.",
+    "meaning": "利潤、獲利",
+    "example": "The new branch made a profit in its first year.",
+    "exampleZh": "新分店第一年就有獲利。",
+    "tip": "常用 make a profit 表示獲利。profitable 是形容詞，意為有利可圖的。"
+  },
+  {
+    "id": 3,
+    "word": "invoice",
+    "pos": "n.",
+    "meaning": "發票、請款單",
+    "example": "Please pay the attached invoice within 30 days.",
+    "exampleZh": "請於 30 天內支付附件請款單上的款項。",
+    "tip": "invoice 用來請款，receipt 則用來證明款項已收。"
+  },
+  {
+    "id": 4,
+    "word": "receipt",
+    "pos": "n.",
+    "meaning": "收據、收訖",
+    "example": "Keep your receipt in case you need a refund.",
+    "exampleZh": "請保留收據，以備退款時使用。",
+    "tip": "upon receipt of 表示「一收到……」，此時 receipt 指收到這個動作。"
+  },
+  {
+    "id": 5,
+    "word": "reimburse",
+    "pos": "v.",
+    "meaning": "償付、核銷並補還",
+    "example": "The company will reimburse you for travel expenses.",
+    "exampleZh": "公司會補還你的差旅費。",
+    "tip": "reimburse 人 for 費用。名詞 reimbursement 常搭配 request。"
+  },
+  {
+    "id": 6,
+    "word": "refund",
+    "pos": "n.",
+    "meaning": "退款",
+    "example": "Customers can request a full refund within seven days.",
+    "exampleZh": "顧客可在七天內申請全額退款。",
+    "tip": "refund 是退回已付款項，reimbursement 多指補還代墊的費用。"
+  },
+  {
+    "id": 7,
+    "word": "affect",
+    "pos": "v.",
+    "meaning": "影響、使改變",
+    "example": "The delay may affect our delivery schedule.",
+    "exampleZh": "這次延誤可能影響我們的交貨時程。",
+    "tip": "affect 直接接受詞。若用名詞 effect，則寫成 have an effect on。"
+  },
+  {
+    "id": 8,
+    "word": "effect",
+    "pos": "n.",
+    "meaning": "效果、影響",
+    "example": "The new policy will take effect on Monday.",
+    "exampleZh": "新政策將於週一生效。",
+    "tip": "take effect 是「生效」，in effect 是「實施中」。注意與動詞 affect 區分。"
+  },
+  {
+    "id": 9,
+    "word": "eligible",
+    "pos": "adj.",
+    "meaning": "符合資格的",
+    "example": "All employees are eligible for the bonus.",
+    "exampleZh": "所有員工都有資格領取這筆獎金。",
+    "tip": "be eligible for 後接名詞，be eligible to 後接原形動詞。"
+  },
+  {
+    "id": 10,
+    "word": "qualified",
+    "pos": "adj.",
+    "meaning": "具備所需技能或資歷的",
+    "example": "We need a qualified accountant to review the records.",
+    "exampleZh": "我們需要一位具備專業資格的會計師審查帳目。",
+    "tip": "qualified 強調技能或資歷，eligible 強調符合規定的條件。"
+  },
+  {
+    "id": 11,
+    "word": "assure",
+    "pos": "v.",
+    "meaning": "向某人保證",
+    "example": "The manager assured us that the order would arrive on time.",
+    "exampleZh": "經理向我們保證訂單會準時送達。",
+    "tip": "assure 人 that 子句，不能漏掉被保證的對象。"
+  },
+  {
+    "id": 12,
+    "word": "ensure",
+    "pos": "v.",
+    "meaning": "確保",
+    "example": "Please ensure that all invoices are signed.",
+    "exampleZh": "請確保所有請款單都已簽署。",
+    "tip": "ensure 後可直接接 that 子句。insure 通常指投保。"
+  },
+  {
+    "id": 13,
+    "word": "insure",
+    "pos": "v.",
+    "meaning": "為……投保",
+    "example": "We insured the shipment against damage.",
+    "exampleZh": "我們為這批貨物投保了損壞險。",
+    "tip": "insure 物品 against 風險。若要表達確保某事發生，則用 ensure。"
+  },
+  {
+    "id": 14,
+    "word": "economic",
+    "pos": "adj.",
+    "meaning": "經濟的、與經濟有關的",
+    "example": "The report predicts steady economic growth.",
+    "exampleZh": "報告預測經濟將穩定成長。",
+    "tip": "economic growth 指經濟成長。形容方法省錢時用 economical。"
+  },
+  {
+    "id": 15,
+    "word": "economical",
+    "pos": "adj.",
+    "meaning": "節省的、經濟實惠的",
+    "example": "Rail is the most economical way to ship these goods.",
+    "exampleZh": "鐵路是運送這批貨物最省錢的方式。",
+    "tip": "economical 強調節省金錢或資源。談論經濟政策則用 economic policy。"
+  }
+]

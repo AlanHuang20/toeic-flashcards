@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多益 700 分單字衝刺卡 / 錯題抽考機</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="bar">
+  <h1><svg viewBox="0 0 50 50" aria-hidden="true">
+    <rect x="6" y="8" width="31" height="37" rx="6" fill="#ffba57" transform="rotate(-12 21 26)"/>
+    <rect x="14" y="5" width="31" height="37" rx="6" fill="#168478" transform="rotate(9 30 23)"/>
+    <path fill="white" d="M34 10 20 25h9l-4 12 15-17h-9z"/>
+  </svg>多益&nbsp;<em>700</em>&nbsp;分單字衝刺卡</h1>
+  <div class="stats">
+    <span>已熟記 <b id="known">0</b> / <b id="total">0</b></span>
+    <span>錯題 <b id="missed">0</b></span>
+  </div>
+  <button id="theme"></button>
+</div></header>
+<main>
+  <nav aria-label="學習模式">
+    <button data-mode="cards">翻牌背單字</button>
+    <button data-mode="quiz">隨機抽考</button>
+    <button data-mode="book">錯題本</button>
+  </nav>
+  <p id="warning" role="alert" hidden>瀏覽器無法儲存進度，重新整理後可能遺失變更。</p>
+  <section id="view" aria-live="polite">正在載入單字…</section>
+</main>
+<template id="art">
+  <svg class="plane" viewBox="0 0 210 134" aria-hidden="true" fill="none" stroke="#233952" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 120C50 130 92 80 65 78S66 140 130 66" stroke-dasharray="5 7"/>
+    <g transform="rotate(-9 152 45)">
+      <path d="M99 34 198 10 154 88 143 57Z" fill="#90ddd1"/>
+      <path d="m143 57-13 18 1-28 67-37Z" fill="#369c94"/>
+      <path d="m99 34 99-24-67 37Z" fill="#cdf4e8"/>
+      <path d="m130 75 22-10-9-8Z" fill="#faf9ed"/>
+    </g>
+  </svg>
+  <svg class="spark" viewBox="0 0 80 80" aria-hidden="true" fill="#ffc758" stroke="#24354d" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M30 9Q33 33 52 35Q34 39 31 61Q27 40 9 36Q27 33 30 9Z"/>
+    <path d="M62 42Q63 54 74 56Q64 57 62 70Q60 58 51 56Q60 54 62 42Z"/>
+  </svg>
+</template>
+</body>
+</html>
