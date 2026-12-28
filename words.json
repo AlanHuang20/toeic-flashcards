@@ -133,5 +133,375 @@
     "example": "Rail is the most economical way to ship these goods.",
     "exampleZh": "鐵路是運送這批貨物最省錢的方式。",
     "tip": "economical 強調節省金錢或資源。談論經濟政策則用 economic policy。"
+  },
+  {
+    "id": "reference-0",
+    "reference": true,
+    "word": "deadline",
+    "meaning": "期限、截止日期、截止日",
+    "pos": "n.",
+    "example": "We must meet the deadline for submitting bids.",
+    "exampleZh": "我們必須在截止日期前提交投標文件。",
+    "tip": "meet a deadline 是如期完成，miss a deadline 是錯過期限。"
+  },
+  {
+    "id": "reference-1",
+    "reference": true,
+    "word": "schedule",
+    "meaning": "行程、時程、時刻表",
+    "pos": "n.",
+    "example": "The project is ahead of schedule.",
+    "exampleZh": "專案進度超前。",
+    "tip": "ahead of schedule 超前，behind schedule 落後，on schedule 如期。"
+  },
+  {
+    "id": "reference-2",
+    "reference": true,
+    "word": "schedule",
+    "meaning": "安排、排定",
+    "pos": "v.",
+    "example": "We scheduled the interview for Friday.",
+    "exampleZh": "我們把面試安排在週五。",
+    "tip": "schedule something for 加日期，be scheduled to 後接原形動詞。"
+  },
+  {
+    "id": "reference-3",
+    "reference": true,
+    "word": "appointment",
+    "meaning": "預約、約會",
+    "pos": "n.",
+    "example": "I made an appointment with the branch manager.",
+    "exampleZh": "我和分行經理約好了見面時間。",
+    "tip": "make an appointment with 人，若要改期則用 reschedule。"
+  },
+  {
+    "id": "reference-4",
+    "reference": true,
+    "word": "available",
+    "meaning": "有空的、可用的、可取得的、可用、有空",
+    "pos": "adj.",
+    "example": "Is the meeting room available this afternoon?",
+    "exampleZh": "今天下午可以使用這間會議室嗎？",
+    "tip": "be available for 後接名詞，be available to 後接原形動詞。"
+  },
+  {
+    "id": "reference-5",
+    "reference": true,
+    "word": "confirm",
+    "meaning": "確認、證實",
+    "pos": "v.",
+    "example": "Please confirm your reservation by Friday.",
+    "exampleZh": "請在週五前確認訂位。",
+    "tip": "confirm 後直接接受詞，名詞是 confirmation。"
+  },
+  {
+    "id": "reference-6",
+    "reference": true,
+    "word": "reservation",
+    "meaning": "預訂、預約、訂位",
+    "pos": "n.",
+    "example": "I would like to change my hotel reservation.",
+    "exampleZh": "我想更改飯店訂房。",
+    "tip": "make a reservation 是預訂，have reservations about 則是對某事有疑慮。"
+  },
+  {
+    "id": "reference-7",
+    "reference": true,
+    "word": "efficient",
+    "meaning": "有效率的、有效率、高效率的",
+    "pos": "adj.",
+    "example": "The new system makes order processing more efficient.",
+    "exampleZh": "新系統讓訂單處理更有效率。",
+    "tip": "efficient 強調節省資源，effective 強調達到效果。"
+  },
+  {
+    "id": "reference-8",
+    "reference": true,
+    "word": "effective",
+    "meaning": "有效的、生效的、有效",
+    "pos": "adj.",
+    "example": "The new pricing policy will be effective next month.",
+    "exampleZh": "新定價政策將於下個月生效。",
+    "tip": "be effective 可指生效，take effect 也表示生效。"
+  },
+  {
+    "id": "reference-9",
+    "reference": true,
+    "word": "purchase",
+    "meaning": "購買、採購",
+    "pos": "v.",
+    "example": "We plan to purchase new equipment next month.",
+    "exampleZh": "我們計畫下個月購買新設備。",
+    "tip": "purchase 可作動詞，也可作名詞，如 proof of purchase 購買證明。"
+  },
+  {
+    "id": "reference-10",
+    "reference": true,
+    "word": "negotiate",
+    "meaning": "協商、談判、交涉",
+    "pos": "v.",
+    "example": "We negotiated a lower price with the supplier.",
+    "exampleZh": "我們與供應商談妥了較低的價格。",
+    "tip": "negotiate with 人，negotiate a contract 指協商合約。"
+  },
+  {
+    "id": "reference-11",
+    "reference": true,
+    "word": "contract",
+    "meaning": "合約、契約、合同",
+    "pos": "n.",
+    "example": "Both parties signed the contract yesterday.",
+    "exampleZh": "雙方昨天簽署了合約。",
+    "tip": "sign a contract 簽約，renew a contract 續約。"
+  },
+  {
+    "id": "reference-12",
+    "reference": true,
+    "word": "budget",
+    "meaning": "預算",
+    "pos": "n.",
+    "example": "The renovation stayed within budget.",
+    "exampleZh": "翻修費用控制在預算內。",
+    "tip": "within budget 在預算內，over budget 超出預算。"
+  },
+  {
+    "id": "reference-13",
+    "reference": true,
+    "word": "apply",
+    "meaning": "申請、應徵",
+    "pos": "v.",
+    "example": "She applied for a position in sales.",
+    "exampleZh": "她應徵了業務部的職位。",
+    "tip": "apply for 職位，apply to 公司。"
+  },
+  {
+    "id": "reference-14",
+    "reference": true,
+    "word": "applicant",
+    "meaning": "申請人、應徵者、求職者",
+    "pos": "n.",
+    "example": "Each applicant must submit a résumé.",
+    "exampleZh": "每位應徵者都必須提交履歷。",
+    "tip": "applicant 指人，application 指申請或申請書。each 後接單數名詞。"
+  },
+  {
+    "id": "reference-15",
+    "reference": true,
+    "word": "require",
+    "meaning": "需要、要求",
+    "pos": "v.",
+    "example": "We require all visitors to sign in.",
+    "exampleZh": "我們要求所有訪客登記。",
+    "tip": "require 人 to 加原形動詞，名詞為 requirement。"
+  },
+  {
+    "id": "reference-16",
+    "reference": true,
+    "word": "maintain",
+    "meaning": "維持、維護、保養",
+    "pos": "v.",
+    "example": "Technicians maintain the equipment regularly.",
+    "exampleZh": "技術人員定期保養設備。",
+    "tip": "名詞 maintenance 的拼法不同，留意中間的 ten。"
+  },
+  {
+    "id": "reference-17",
+    "reference": true,
+    "word": "postpone",
+    "meaning": "延後、延期、推遲",
+    "pos": "v.",
+    "example": "We postponed signing the agreement until Monday.",
+    "exampleZh": "我們把簽署協議的時間延到週一。",
+    "tip": "postpone 後接名詞或動名詞，例句中用 signing。"
+  },
+  {
+    "id": "reference-18",
+    "reference": true,
+    "word": "attend",
+    "meaning": "出席、參加",
+    "pos": "v.",
+    "example": "All managers must attend the meeting.",
+    "exampleZh": "所有經理都必須出席會議。",
+    "tip": "attend a meeting 直接接受詞，attend to 是處理或照料。"
+  },
+  {
+    "id": "reference-19",
+    "reference": true,
+    "word": "accommodate",
+    "meaning": "容納、提供住宿",
+    "pos": "v.",
+    "example": "The conference room can accommodate 80 people.",
+    "exampleZh": "這間會議室可容納八十人。",
+    "tip": "注意雙寫 c 和 m。名詞是 accommodation。"
+  },
+  {
+    "id": "reference-20",
+    "reference": true,
+    "word": "convenient",
+    "meaning": "方便、方便的、便利的",
+    "pos": "adj.",
+    "example": "Would Friday be convenient for you?",
+    "exampleZh": "週五對你來說方便嗎？",
+    "tip": "詢問對方是否方便，常以時間作主詞，搭配 for you。"
+  },
+  {
+    "id": "reference-21",
+    "reference": true,
+    "word": "opportunity",
+    "meaning": "機會",
+    "pos": "n.",
+    "example": "The internship gave me an opportunity to work abroad.",
+    "exampleZh": "這份實習給了我到國外工作的機會。",
+    "tip": "an opportunity to 後接原形動詞，也可以用 an opportunity for 加名詞。"
+  },
+  {
+    "id": "reference-22",
+    "reference": true,
+    "word": "bank",
+    "meaning": "銀行",
+    "pos": "n.",
+    "example": "The bank approved our loan application.",
+    "exampleZh": "銀行核准了我們的貸款申請。",
+    "tip": "bank account 是銀行帳戶，bank statement 是銀行對帳單。"
+  },
+  {
+    "id": "reference-23",
+    "reference": true,
+    "word": "bank",
+    "meaning": "河岸、岸邊",
+    "pos": "n.",
+    "example": "The hotel stands on the bank of the river.",
+    "exampleZh": "那家飯店坐落在河岸上。",
+    "tip": "on the bank of a river 表示位於河岸上，注意 bank 的多義用法。"
+  },
+  {
+    "id": "reference-24",
+    "reference": true,
+    "word": "apple",
+    "meaning": "蘋果",
+    "pos": "n.",
+    "example": "Each lunch box includes an apple.",
+    "exampleZh": "每份餐盒都附一顆蘋果。",
+    "tip": "apple 是可數名詞，單數前用 an，複數為 apples。"
+  },
+  {
+    "id": "adv-0",
+    "reference": true,
+    "word": "roughly",
+    "meaning": "粗略、粗略地、粗略的、概略、概略地",
+    "pos": "adv.",
+    "example": "We roughly estimated the cost of renovating the office.",
+    "exampleZh": "我們粗略估算了辦公室的翻修費用。",
+    "tip": "roughly 修飾 estimated，表示只做初步估算。形容詞用 rough，如 a rough estimate。"
+  },
+  {
+    "id": "adv-1",
+    "reference": true,
+    "word": "roughly",
+    "meaning": "大約、約、大概、差不多",
+    "pos": "adv.",
+    "example": "Roughly 60 percent of our orders come from overseas.",
+    "exampleZh": "我們約有六成的訂單來自海外。",
+    "tip": "roughly 放在數字前表示約略的數量，可換成 approximately。"
+  },
+  {
+    "id": "adv-2",
+    "reference": true,
+    "word": "roughly",
+    "meaning": "粗暴、粗暴地、粗魯地",
+    "pos": "adv.",
+    "example": "Several boxes were damaged because they were handled roughly.",
+    "exampleZh": "有幾個箱子因搬運時動作粗暴而受損。",
+    "tip": "handle something roughly 指粗暴地搬動或對待某物，這裡與數量無關。"
+  },
+  {
+    "id": "adv-3",
+    "reference": true,
+    "word": "deliberately",
+    "meaning": "故意、故意地、刻意、刻意地、有意地",
+    "pos": "adv.",
+    "example": "The designer deliberately left space for the company logo.",
+    "exampleZh": "設計師刻意留了空間放公司標誌。",
+    "tip": "deliberately 在這裡表示有意為之，近義片語為 on purpose，反義詞為 accidentally。"
+  },
+  {
+    "id": "adv-4",
+    "reference": true,
+    "word": "deliberately",
+    "meaning": "從容地、慎重地、謹慎地",
+    "pos": "adv.",
+    "example": "She spoke slowly and deliberately so that everyone could follow.",
+    "exampleZh": "她說得緩慢而慎重，讓每個人都能跟上。",
+    "tip": "與 slowly 並列時，deliberately 可表示經過思考、沉著地行動。"
+  },
+  {
+    "id": "adv-5",
+    "reference": true,
+    "word": "temporarily",
+    "meaning": "暫時、暫時地",
+    "pos": "adv.",
+    "example": "The main entrance is temporarily closed for repairs.",
+    "exampleZh": "正門因維修暫時關閉。",
+    "tip": "temporarily 修飾 closed。名詞前用形容詞 temporary，如 a temporary closure。"
+  },
+  {
+    "id": "adv-6",
+    "reference": true,
+    "word": "approximately",
+    "meaning": "大約、約、大概",
+    "pos": "adv.",
+    "example": "Delivery takes approximately five business days.",
+    "exampleZh": "送貨大約需要五個工作天。",
+    "tip": "approximately 常放在數量前。business days 指工作天。"
+  },
+  {
+    "id": "adv-7",
+    "reference": true,
+    "word": "promptly",
+    "meaning": "迅速、迅速地、立即",
+    "pos": "adv.",
+    "example": "Our support team responds promptly to customer inquiries.",
+    "exampleZh": "客服團隊會迅速回覆顧客的詢問。",
+    "tip": "respond to 表示回覆，promptly 修飾動詞 responds。"
+  },
+  {
+    "id": "adv-8",
+    "reference": true,
+    "word": "promptly",
+    "meaning": "準時、準時地",
+    "pos": "adv.",
+    "example": "The briefing will begin promptly at nine.",
+    "exampleZh": "簡報會將於九點準時開始。",
+    "tip": "promptly at 加時間表示準時，請依上下文區分「迅速」與「準時」。"
+  },
+  {
+    "id": "adv-9",
+    "reference": true,
+    "word": "significantly",
+    "meaning": "顯著、顯著地、大幅、大幅地",
+    "pos": "adv.",
+    "example": "Shipping costs have fallen significantly this quarter.",
+    "exampleZh": "本季運費已大幅下降。",
+    "tip": "動詞用 fall significantly，改成名詞時用 a significant fall。"
+  },
+  {
+    "id": "adv-10",
+    "reference": true,
+    "word": "reluctantly",
+    "meaning": "勉強、不情願地、勉強地",
+    "pos": "adv.",
+    "example": "The manager reluctantly agreed to extend the deadline.",
+    "exampleZh": "經理勉強同意延長期限。",
+    "tip": "reluctantly 修飾 agreed。形容詞用 be reluctant to 加原形動詞。"
+  },
+  {
+    "id": "adv-11",
+    "reference": true,
+    "word": "accurately",
+    "meaning": "準確、準確地、精確地",
+    "pos": "adv.",
+    "example": "Please record each payment accurately.",
+    "exampleZh": "請準確記錄每筆款項。",
+    "tip": "副詞 accurately 修飾 record，形容詞 accurate 則可修飾名詞 records。"
   }
 ]

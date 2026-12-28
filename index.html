@@ -26,6 +26,26 @@
     <button data-mode="quiz">隨機抽考</button>
     <button data-mode="book">錯題本</button>
   </nav>
+  <div class="newbar"><button id="newWord" disabled>＋ 新增單字</button></div>
+  <dialog id="editor" aria-labelledby="editTitle">
+    <div class="row"><h2 id="editTitle">新增單字</h2><button id="closeEdit" aria-label="關閉">✕</button></div>
+    <form id="lookup" autocomplete="off">
+      <label>英文單字或片語<input id="english" required maxlength="70" placeholder="例如 deadline" autocomplete="off" autocapitalize="off" autofocus></label>
+      <label>中文意思<input id="chinese" autocomplete="off" required maxlength="100" placeholder="例如 截止日期"></label>
+      <label class="net"><input type="checkbox" id="online" checked>允許線上補充</label>
+      <small>內建例句不足時，將英文送到 Free Dictionary API，缺少例句時再查 Tatoeba。英文例句送到 MyMemory 翻譯。中文與進度只存於此瀏覽器。</small>
+      <button class="primary">補齊並預覽</button>
+    </form>
+    <p id="notice" role="status"></p>
+    <form id="preview" autocomplete="off" hidden>
+      <label id="senseLabel">選擇用法<select id="sense"></select></label>
+      <label>詞性<input id="pos" required maxlength="30"></label>
+      <label>英文例句<textarea id="example" lang="en" placeholder="暫無例句，可留空" maxlength="500"></textarea></label>
+      <label>中文翻譯<textarea id="exampleZh" placeholder="暫無翻譯，可留空" maxlength="500"></textarea></label>
+      <label>學習提示<textarea id="tip" required maxlength="500"></textarea></label>
+      <button class="primary">加入單字卡</button>
+    </form>
+  </dialog>
   <p id="warning" role="alert" hidden>瀏覽器無法儲存進度，重新整理後可能遺失變更。</p>
   <section id="view" aria-live="polite">正在載入單字…</section>
 </main>
